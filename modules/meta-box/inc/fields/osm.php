@@ -123,8 +123,9 @@ class RWMB_OSM_Field extends RWMB_Field {
 		if ( is_string( $location ) ) {
 			list( $latitude, $longitude, $zoom ) = explode( ',', $location . ',,' );
 		} else {
-			// phpcs:ignore WordPress.PHP.DontExtract.extract_extract
-			extract( $location );
+			$latitude  = $location['latitude'] ?? '';
+			$longitude = $location['longitude'] ?? '';
+			$zoom      = $location['zoom'] ?? '';
 		}
 
 		if ( ! $latitude || ! $longitude ) {
@@ -162,7 +163,7 @@ class RWMB_OSM_Field extends RWMB_Field {
 
 		$output = sprintf(
 			'<div class="rwmb-osm-canvas" data-osm_options="%s" style="width:%s;height:%s"></div>',
-			esc_attr( wp_json_encode( $args ) ),
+			esc_attr( wp_json_encode( $args, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT ) ),
 			esc_attr( $args['width'] ),
 			esc_attr( $args['height'] )
 		);

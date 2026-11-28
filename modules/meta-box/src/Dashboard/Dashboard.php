@@ -153,7 +153,7 @@ class Dashboard {
 	}
 
 	private function is_bundled(): bool {
-		// @codingStandardsIgnoreLine
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		foreach ( $_REQUEST as $key => $value ) {
 			if ( str_contains( $key, 'tgmpa' ) || ( is_string( $value ) && str_contains( $value, 'tgmpa' ) ) ) {
 				return true;
@@ -204,6 +204,14 @@ class Dashboard {
 
 		if ( ! $plugin || ! $action || ! in_array( $action, [ 'install', 'activate' ], true ) ) {
 			wp_send_json_error();
+		}
+
+		// Installing also activates the plugin, so it needs both capabilities.
+		$capabilities = 'install' === $action ? [ 'install_plugins', 'activate_plugins' ] : [ 'activate_plugins' ];
+		foreach ( $capabilities as $capability ) {
+			if ( ! current_user_can( $capability ) ) {
+				wp_send_json_error();
+			}
 		}
 
 		if ( $action === 'install' ) {
@@ -278,6 +286,11 @@ class Dashboard {
 
 	public function get_feed(): void {
 		check_ajax_referer( 'feed' );
+
+		// The feed is only shown on the Dashboard, which requires this capability.
+		if ( ! current_user_can( 'activate_plugins' ) ) {
+			wp_send_json_error();
+		}
 
 		$rss = fetch_feed( 'https://feeds.feedburner.com/metaboxio' );
 

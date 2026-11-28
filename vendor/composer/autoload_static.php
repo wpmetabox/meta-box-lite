@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit8a59c71b389c66ade363236ca67770f5
+class ComposerStaticInit7a28eeeee83ef9a8ca041d5e410b6e82
 {
     public static $files = array (
         'a5c46146abbe604d5c1093a7f3da03bd' => __DIR__ . '/..' . '/elightup/twig/src/deprecation-contracts.php',
@@ -135,9 +135,9 @@ class ComposerStaticInit8a59c71b389c66ade363236ca67770f5
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit8a59c71b389c66ade363236ca67770f5::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit8a59c71b389c66ade363236ca67770f5::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit8a59c71b389c66ade363236ca67770f5::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit7a28eeeee83ef9a8ca041d5e410b6e82::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit7a28eeeee83ef9a8ca041d5e410b6e82::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit7a28eeeee83ef9a8ca041d5e410b6e82::$classMap;
 
         }, null, ClassLoader::class);
     }
