@@ -1,15 +1,15 @@
 <?php
 /**
- * Plugin Name: Meta Box Lite
- * Plugin URI:  https://metabox.io/pricing/
- * Description: A feature-rich free UI version of Meta Box.
- * Version:     2.12.1
+ * Plugin Name:       Meta Box Lite
+ * Plugin URI:        https://metabox.io/pricing/
+ * Description:       A feature-rich free UI version of Meta Box.
+ * Version:           2.13.0
  * Requires at least: 6.7
  * Requires PHP:      7.4
- * Author:      MetaBox.io
- * Author URI:  https://metabox.io
- * License:     GPL2+
- * Text Domain: meta-box-lite
+ * Author:            MetaBox.io
+ * Author URI:        https://metabox.io
+ * License:           GPL2+
+ * Text Domain:       meta-box-lite
  *
  * Copyright (C) 2010-2025 Tran Ngoc Tuan Anh. All rights reserved.
  *

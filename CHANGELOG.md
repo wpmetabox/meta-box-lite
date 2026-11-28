@@ -1,3 +1,27 @@
+### 2.13.0 - 2026-11-28
+
+**Highlights:**
+
+Duplicate field groups, custom models, settings pages and relationships with one click in MB Builder. For more details, please see [this blog post](https://metabox.io/meta-box-aio-3-15/).
+
+**Other changes:**
+
+- Security: prevent stored XSS via entity-encoded content in the map info window
+- Security: prevent XSS in the autocomplete field
+- Security: check user capabilities for Dashboard Ajax requests
+- Load icon field options via Ajax to reduce the page size when there are many icons
+- Fix a fatal error with the block editor field on the front end
+- Fix TinyMCE not loading on the front end when a form has a block editor field
+- Fix media fields not clearing the list when the form is reset
+- Fix the icon field showing [object Object] on pages that load selectWoo
+- Fix validation running on forms outside the area being initialized
+- Fix columns overflowing on small screens
+- Show a disabled state for the switch field
+- Status column: check the user's permission before toggling the status (MB Builder)
+- Fix duplicate fields when editing validation rules (MB Builder)
+- Fix the upload folder setting on Windows (MB Builder)
+- Fix missing Elementor V4 styles in Meta Box Group skins (MB Elementor Integrator)
+
 ### 2.12.1 - 2026-11-12
 
 - Fix form being saved when a required checkbox or radio list is empty
