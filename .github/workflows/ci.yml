@@ -9,3 +9,8 @@ jobs:
     uses: wpmetabox/meta-box/.github/workflows/php-compat.yml@master
     with:
       php_min: "7.4"
+      composer: true
+      ssh: true
+    secrets:
+      SSH_KEY: ${{ secrets.SSH_KEY }}
+      SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
