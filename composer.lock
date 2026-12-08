@@ -364,16 +364,16 @@
         },
         {
             "name": "wpmetabox/mb-custom-post-type",
-            "version": "2.13.2",
+            "version": "2.13.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wpmetabox/mb-custom-post-type.git",
-                "reference": "b71e8b0147af118672b6d2e65440891884260e02"
+                "reference": "e9987b5afcd727da48866ccae18041126847fb87"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpmetabox/mb-custom-post-type/zipball/b71e8b0147af118672b6d2e65440891884260e02",
-                "reference": "b71e8b0147af118672b6d2e65440891884260e02",
+                "url": "https://api.github.com/repos/wpmetabox/mb-custom-post-type/zipball/e9987b5afcd727da48866ccae18041126847fb87",
+                "reference": "e9987b5afcd727da48866ccae18041126847fb87",
                 "shasum": ""
             },
             "require": {
@@ -407,10 +407,10 @@
             ],
             "support": {
                 "issues": "https://github.com/wpmetabox/mb-custom-post-type/issues",
-                "source": "https://github.com/wpmetabox/mb-custom-post-type/tree/2.13.2"
+                "source": "https://github.com/wpmetabox/mb-custom-post-type/tree/2.13.3"
             },
-            "time": "2026-11-28T12:01:09+00:00",
-            "published-time": "2026-11-28T12:02:51+00:00"
+            "time": "2026-12-08T03:19:19+00:00",
+            "published-time": "2026-12-08T03:20:29+00:00"
         },
         {
             "name": "wpmetabox/mb-divi-integrator",
@@ -585,17 +585,23 @@
         },
         {
             "name": "wpmetabox/mb-relationships",
-            "version": "1.14.0",
+            "version": "1.14.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wpmetabox/mb-relationships.git",
-                "reference": "c4232df192f9e8610995478bc4737887f7e0206b"
+                "reference": "53341b450073cf36eba5e3f207fb041d8cc7b96b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpmetabox/mb-relationships/zipball/c4232df192f9e8610995478bc4737887f7e0206b",
-                "reference": "c4232df192f9e8610995478bc4737887f7e0206b",
+                "url": "https://api.github.com/repos/wpmetabox/mb-relationships/zipball/53341b450073cf36eba5e3f207fb041d8cc7b96b",
+                "reference": "53341b450073cf36eba5e3f207fb041d8cc7b96b",
                 "shasum": ""
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.6",
+                "wp-phpunit/wp-phpunit": "^7.1",
+                "wpmetabox/meta-box": "^5.15",
+                "yoast/phpunit-polyfills": "^4.0"
             },
             "type": "wordpress-plugin",
             "notification-url": "https://packagist.org/downloads/",
@@ -627,10 +633,10 @@
             ],
             "support": {
                 "issues": "https://github.com/wpmetabox/mb-relationships/issues",
-                "source": "https://github.com/wpmetabox/mb-relationships/tree/1.14.0"
+                "source": "https://github.com/wpmetabox/mb-relationships/tree/1.14.1"
             },
-            "time": "2026-10-07T08:45:32+00:00",
-            "published-time": "2026-10-07T08:45:43+00:00"
+            "time": "2026-12-08T03:18:48+00:00",
+            "published-time": "2026-12-08T03:20:28+00:00"
         },
         {
             "name": "wpmetabox/mb-rest-api",
@@ -815,16 +821,16 @@
         },
         {
             "name": "wpmetabox/meta-box",
-            "version": "5.15.6",
+            "version": "5.15.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wpmetabox/meta-box.git",
-                "reference": "f0035f5f29ffe681406289036119e57b82784aab"
+                "reference": "5826eae7e90f51de10389d11171a40c19d9c8651"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpmetabox/meta-box/zipball/f0035f5f29ffe681406289036119e57b82784aab",
-                "reference": "f0035f5f29ffe681406289036119e57b82784aab",
+                "url": "https://api.github.com/repos/wpmetabox/meta-box/zipball/5826eae7e90f51de10389d11171a40c19d9c8651",
+                "reference": "5826eae7e90f51de10389d11171a40c19d9c8651",
                 "shasum": ""
             },
             "require": {
@@ -902,10 +908,10 @@
             ],
             "support": {
                 "issues": "https://github.com/wpmetabox/meta-box/issues",
-                "source": "https://github.com/wpmetabox/meta-box/tree/5.15.6"
+                "source": "https://github.com/wpmetabox/meta-box/tree/5.15.7"
             },
-            "time": "2026-11-28T12:00:58+00:00",
-            "published-time": "2026-11-28T12:02:33+00:00"
+            "time": "2026-12-08T02:29:15+00:00",
+            "published-time": "2026-12-08T02:38:55+00:00"
         },
         {
             "name": "wpmetabox/meta-box-beaver-themer-integrator",
@@ -961,16 +967,16 @@
         },
         {
             "name": "wpmetabox/meta-box-builder",
-            "version": "5.7.0",
+            "version": "5.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wpmetabox/meta-box-builder.git",
-                "reference": "76eb476eb555db833c1ccf56ce6a2cca5defd935"
+                "reference": "5a0cd5cff56561f7bb16e1e2ed6c4c21f67e7064"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wpmetabox/meta-box-builder/zipball/76eb476eb555db833c1ccf56ce6a2cca5defd935",
-                "reference": "76eb476eb555db833c1ccf56ce6a2cca5defd935",
+                "url": "https://api.github.com/repos/wpmetabox/meta-box-builder/zipball/5a0cd5cff56561f7bb16e1e2ed6c4c21f67e7064",
+                "reference": "5a0cd5cff56561f7bb16e1e2ed6c4c21f67e7064",
                 "shasum": ""
             },
             "require": {
@@ -1044,10 +1050,10 @@
             "description": "MB Builder extension for Meta Box",
             "support": {
                 "issues": "https://github.com/wpmetabox/meta-box-builder/issues",
-                "source": "https://github.com/wpmetabox/meta-box-builder/tree/5.7.0"
+                "source": "https://github.com/wpmetabox/meta-box-builder/tree/5.8.0"
             },
-            "time": "2026-11-28T12:09:33+00:00",
-            "published-time": "2026-11-28T12:11:10+00:00"
+            "time": "2026-12-08T03:19:02+00:00",
+            "published-time": "2026-12-08T03:20:10+00:00"
         },
         {
             "name": "wpmetabox/meta-box-facetwp-integrator",
