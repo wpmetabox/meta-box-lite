@@ -5,7 +5,7 @@ Tags: custom fields, custom post types, post type, custom taxonomies, meta box
 Requires at least: 6.7
 Requires PHP: 7.4
 Tested up to: 7.1
-Stable tag: 2.13.0
+Stable tag: 2.14.0
 License: GPLv2 or later
 
 A powerful and performant tool to create custom post types and custom fields for WordPress.
@@ -45,6 +45,21 @@ No data is collected or shared by this plugin. However, YouTube may collect data
 [Get started here](https://docs.metabox.io/introduction/).
 
 == Changelog ==
+
+= 2.14.0 - 2026-12-08 =
+
+**Highlights:**
+
+Add the **Order** setting for field groups to set which field group shows first when they have the same priority, and **Copy/Paste conditional logic** in the field options menu to reuse rules in other fields (MB Builder). For more details, please see the documentation for [field group settings](https://docs.metabox.io/extensions/meta-box-builder/#field-group-settings) and [copying conditional logic](https://docs.metabox.io/extensions/meta-box-builder/#copying-conditional-logic).
+
+**Other changes:**
+
+- Security: prevent stored XSS via attachment data in media fields and check permissions before attaching media to posts
+- Fix textarea, wysiwyg and block editor fields breaking HTML when saving
+- Textarea and wysiwyg fields skip HTML filtering for users who can post unfiltered HTML (administrators and editors on single sites)
+- Fix previous/next post links for reordered post types on WordPress 6.9+ (MB Custom Post Types)
+- Fix the relationship field ignoring `post_status` in `query_args` (MB Relationships)
+- Improve performance: load Font Awesome icons, field groups and relationships faster
 
 = 2.13.0 - 2026-11-28 =
 

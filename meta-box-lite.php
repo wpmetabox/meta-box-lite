@@ -3,7 +3,7 @@
  * Plugin Name:       Meta Box Lite
  * Plugin URI:        https://metabox.io/pricing/
  * Description:       A feature-rich free UI version of Meta Box.
- * Version:           2.13.0
+ * Version:           2.14.0
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            MetaBox.io
